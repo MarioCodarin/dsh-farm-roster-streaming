@@ -26,12 +26,6 @@
             Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated.
             Capability: identity. No live farm traffic is authorized by this profile.
             Stop at the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: deepseek-v4.1-flash-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -219,12 +213,6 @@
             Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability:
             playback. No live farm traffic is authorized by this profile. Stop at
             the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: kimi-k3.1-pro-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -413,12 +401,6 @@
             Preferred model for this role: refuseless/deepseek-v4.1-flash-fast. Capability:
             population. No live farm traffic is authorized by this profile. Stop at
             the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: deepseek-v4.1-flash-fast
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -606,12 +588,6 @@
             Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability:
             measurement. No live farm traffic is authorized by this profile. Stop
             at the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: kimi-k3.1-pro-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -798,12 +774,6 @@
             Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability:
             operations. No live farm traffic is authorized by this profile. Stop at
             the experiment approval boundary.'
-      - id: agent-default-model
-        name: '@deepseek-ai/dsh-agent-default-model'
-        config:
-          provider: refuseless
-          model: kimi-k3.1-pro-abliterated
-          reasoningEffort: high
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
