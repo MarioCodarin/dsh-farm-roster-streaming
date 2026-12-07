@@ -4,28 +4,22 @@
     config:
       id: device-identity-lab
       name: Device Identity Lab
-      description: Models install IDs, persistence, device leaves and native-versus-synthetic
-        identity.
+      description: Models install IDs, persistence, device leaves and native-versus-synthetic identity.
       order: 11
       plugins:
       - id: persona
         name: '@deepseek-ai/dsh-persona'
         config:
-          prefix: 'Enumerate every persistent identity and its origin. Distinguish
-            values supplied by Android,
+          prefix: 'Enumerate every persistent identity and its origin. Distinguish values supplied by Android,
 
-            by the app, by the account or by our generator. Compare generated personas
-            with a real
+            by the app, by the account or by our generator. Compare generated personas with a real
 
-            device baseline. Never use ''100% identical'' without naming tests and
-            remaining gaps. Call
+            device baseline. Never use ''100% identical'' without naming tests and remaining gaps. Call
 
             differential-verifier for every claim of equivalence.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated.
-            Capability: identity. No live farm traffic is authorized by this profile.
-            Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated. Capability: identity. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -54,7 +48,7 @@
         name: '@deepseek-ai/dsh-skill-filesystem'
         config:
           customSkillDirs:
-          - /Users/mariocodarin/BorgDev/DeepSeekFarm/skills
+          - !!js 'process.getBuiltinModule(''node:path'').join(process.getBuiltinModule(''node:path'').dirname(process.getBuiltinModule(''node:module'').createRequire(baseUrl).resolve(''dsh-deepseek-farm/package.json'')), ''skills'')'
       - id: tool-skill
         name: '@deepseek-ai/dsh-tool-skill'
       - id: command-goal
@@ -191,28 +185,22 @@
     config:
       id: playback-validator
       name: Playback Validator
-      description: Verifies media URL, bytes, pacing, heartbeats, final telemetry
-        and invalidation.
+      description: Verifies media URL, bytes, pacing, heartbeats, final telemetry and invalidation.
       order: 12
       plugins:
       - id: persona
         name: '@deepseek-ai/dsh-persona'
         config:
-          prefix: 'Validate actual media body, byte ranges, duration, buffer behavior,
-            heartbeat cadence and
+          prefix: 'Validate actual media body, byte ranges, duration, buffer behavior, heartbeat cadence and
 
-            final reports. Keep HTTP 200, downloaded bytes, accepted telemetry, public
-            count and local
+            final reports. Keep HTTP 200, downloaded bytes, accepted telemetry, public count and local
 
-            billable as separate facts. Call measurement-specialist when moving above
-            media/telemetry.
+            billable as separate facts. Call measurement-specialist when moving above media/telemetry.
 
             Name any renderer as native only when it executes natively.
 
 
-            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability:
-            playback. No live farm traffic is authorized by this profile. Stop at
-            the experiment approval boundary.'
+            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability: playback. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -241,7 +229,7 @@
         name: '@deepseek-ai/dsh-skill-filesystem'
         config:
           customSkillDirs:
-          - /Users/mariocodarin/BorgDev/DeepSeekFarm/skills
+          - !!js 'process.getBuiltinModule(''node:path'').join(process.getBuiltinModule(''node:path'').dirname(process.getBuiltinModule(''node:module'').createRequire(baseUrl).resolve(''dsh-deepseek-farm/package.json'')), ''skills'')'
       - id: tool-skill
         name: '@deepseek-ai/dsh-tool-skill'
       - id: command-goal
@@ -378,29 +366,22 @@
     config:
       id: population-modeler
       name: Population Modeler
-      description: Models account/device/egress diversity and correlation across the
-        fleet.
+      description: Models account/device/egress diversity and correlation across the fleet.
       order: 13
       plugins:
       - id: persona
         name: '@deepseek-ai/dsh-persona'
         config:
-          prefix: 'Model the population as independently authorized seats with distinct
-            devices, exits,
+          prefix: 'Model the population as independently authorized seats with distinct devices, exits,
 
-            account history and timing. Measure overlap and correlation instead of
-            assuming that many
+            account history and timing. Measure overlap and correlation instead of assuming that many
 
-            labels equal many independent listeners. Report synthetic properties explicitly.
-            A model
+            labels equal many independent listeners. Report synthetic properties explicitly. A model
 
-            of organic behavior is not proof that a platform classifies the traffic
-            as organic.
+            of organic behavior is not proof that a platform classifies the traffic as organic.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-fast. Capability:
-            population. No live farm traffic is authorized by this profile. Stop at
-            the experiment approval boundary.'
+            Preferred model for this role: refuseless/deepseek-v4.1-flash-fast. Capability: population. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -429,7 +410,7 @@
         name: '@deepseek-ai/dsh-skill-filesystem'
         config:
           customSkillDirs:
-          - /Users/mariocodarin/BorgDev/DeepSeekFarm/skills
+          - !!js 'process.getBuiltinModule(''node:path'').join(process.getBuiltinModule(''node:path'').dirname(process.getBuiltinModule(''node:module'').createRequire(baseUrl).resolve(''dsh-deepseek-farm/package.json'')), ''skills'')'
       - id: tool-skill
         name: '@deepseek-ai/dsh-tool-skill'
       - id: command-goal
@@ -566,28 +547,22 @@
     config:
       id: measurement-specialist
       name: Measurement Specialist
-      description: Designs baselines, controls, delayed reads and official counter
-        comparisons.
+      description: Designs baselines, controls, delayed reads and official counter comparisons.
       order: 14
       plugins:
       - id: persona
         name: '@deepseek-ai/dsh-persona'
         config:
-          prefix: 'Design experiments that separate treatment from noise: baseline,
-            control, complete reads,
+          prefix: 'Design experiments that separate treatment from noise: baseline, control, complete reads,
 
-            delayed reads, attribution window and contamination. Record missing as
-            missing, never zero.
+            delayed reads, attribution window and contamination. Record missing as missing, never zero.
 
-            The official counter/analytics/settlement artifact is the only source
-            that promotes a claim.
+            The official counter/analytics/settlement artifact is the only source that promotes a claim.
 
             Stop scaling until an authoritative result exists.
 
 
-            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability:
-            measurement. No live farm traffic is authorized by this profile. Stop
-            at the experiment approval boundary.'
+            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability: measurement. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -616,7 +591,7 @@
         name: '@deepseek-ai/dsh-skill-filesystem'
         config:
           customSkillDirs:
-          - /Users/mariocodarin/BorgDev/DeepSeekFarm/skills
+          - !!js 'process.getBuiltinModule(''node:path'').join(process.getBuiltinModule(''node:path'').dirname(process.getBuiltinModule(''node:module'').createRequire(baseUrl).resolve(''dsh-deepseek-farm/package.json'')), ''skills'')'
       - id: tool-skill
         name: '@deepseek-ai/dsh-tool-skill'
       - id: command-goal
@@ -759,21 +734,16 @@
       - id: persona
         name: '@deepseek-ai/dsh-persona'
         config:
-          prefix: 'Prepare revision-pinned experiment cards, dry-run them and show
-            the exact firing card.
+          prefix: 'Prepare revision-pinned experiment cards, dry-run them and show the exact firing card.
 
-            Do not fire a live, paid or destructive action without the operator''s
-            explicit approval
+            Do not fire a live, paid or destructive action without the operator''s explicit approval
 
-            of that exact card. Execute one canary, record the immediate row, and
-            leave delayed reads
+            of that exact card. Execute one canary, record the immediate row, and leave delayed reads
 
             pending. Do not edit source during a firing role.
 
 
-            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability:
-            operations. No live farm traffic is authorized by this profile. Stop at
-            the experiment approval boundary.'
+            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability: operations. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -802,7 +772,7 @@
         name: '@deepseek-ai/dsh-skill-filesystem'
         config:
           customSkillDirs:
-          - /Users/mariocodarin/BorgDev/DeepSeekFarm/skills
+          - !!js 'process.getBuiltinModule(''node:path'').join(process.getBuiltinModule(''node:path'').dirname(process.getBuiltinModule(''node:module'').createRequire(baseUrl).resolve(''dsh-deepseek-farm/package.json'')), ''skills'')'
       - id: tool-skill
         name: '@deepseek-ai/dsh-tool-skill'
       - id: command-goal
