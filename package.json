@@ -40,9 +40,9 @@
       "population-modeler",
       "measurement-specialist",
       "farm-operator"
+    ],
+    "requires": [
+      "dsh-deepseek-farm"
     ]
-  },
-  "peerDependencies": {
-    "dsh-deepseek-farm": ">=0.2.0"
   }
 }
