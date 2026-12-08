@@ -388,7 +388,7 @@
             of organic behavior is not proof that a platform classifies the traffic as organic.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated-fast. Capability: population. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/deepseek-v4.1-flash-fast. Capability: population. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
