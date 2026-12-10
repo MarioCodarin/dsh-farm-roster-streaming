@@ -19,7 +19,7 @@
             differential-verifier for every claim of equivalence.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated. Capability: identity. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: identity. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -611,7 +611,7 @@
             Stop scaling until an authoritative result exists.
 
 
-            Preferred model for this role: refuseless/deepseek-v4.1-flash-abliterated. Capability: measurement. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: measurement. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -806,7 +806,7 @@
             pending. Do not edit source during a firing role.
 
 
-            Preferred model for this role: refuseless/kimi-k3.1-pro-abliterated. Capability: operations. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: operations. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
