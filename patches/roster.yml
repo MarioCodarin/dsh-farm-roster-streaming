@@ -66,6 +66,10 @@
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
             modelPolicies:
+            - provider: orcarouter
+              model: deepseek/deepseek-v4.1-flash-1017
+              summarizationProvider: refuseless
+              summarizationModel: qwen4-35b-abliterated
             - provider: neuralwatt
               model: deepseek-v4.1-flash
               summarizationProvider: refuseless
@@ -210,7 +214,7 @@
             Name any renderer as native only when it executes natively.
 
 
-            Preferred model for this role: neuralwatt/deepseek-v4.1-flash. Capability: playback. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1017. Capability: playback. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -257,6 +261,10 @@
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
             modelPolicies:
+            - provider: orcarouter
+              model: deepseek/deepseek-v4.1-flash-1017
+              summarizationProvider: refuseless
+              summarizationModel: qwen4-35b-abliterated
             - provider: neuralwatt
               model: deepseek-v4.1-flash
               summarizationProvider: refuseless
@@ -408,7 +416,7 @@
             of organic behavior is not proof that a platform classifies the traffic as organic.
 
 
-            Preferred model for this role: neuralwatt/deepseek-v4.1-flash. Capability: population. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1017. Capability: population. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -455,6 +463,10 @@
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
             modelPolicies:
+            - provider: orcarouter
+              model: deepseek/deepseek-v4.1-flash-1017
+              summarizationProvider: refuseless
+              summarizationModel: qwen4-35b-abliterated
             - provider: neuralwatt
               model: deepseek-v4.1-flash
               summarizationProvider: refuseless
@@ -646,6 +658,10 @@
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
             modelPolicies:
+            - provider: orcarouter
+              model: deepseek/deepseek-v4.1-flash-1017
+              summarizationProvider: refuseless
+              summarizationModel: qwen4-35b-abliterated
             - provider: neuralwatt
               model: deepseek-v4.1-flash
               summarizationProvider: refuseless
@@ -837,6 +853,10 @@
           name: '@deepseek-ai/dsh-compaction-basic'
           config:
             modelPolicies:
+            - provider: orcarouter
+              model: deepseek/deepseek-v4.1-flash-1017
+              summarizationProvider: refuseless
+              summarizationModel: qwen4-35b-abliterated
             - provider: neuralwatt
               model: deepseek-v4.1-flash
               summarizationProvider: refuseless
