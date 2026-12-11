@@ -19,7 +19,7 @@
             differential-verifier for every claim of equivalence.
 
 
-            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: identity. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/orca/orcacyber-flash-1.0. Capability: identity. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -68,16 +68,8 @@
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1017
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: neuralwatt
-              model: deepseek-v4.1-flash
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: refuseless
-              model: deepseek-v4.1-flash-fast
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
         - id: command-compact
           name: '@deepseek-ai/dsh-command-compact'
         - id: tool-result-pruner
@@ -263,16 +255,8 @@
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1017
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: neuralwatt
-              model: deepseek-v4.1-flash
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: refuseless
-              model: deepseek-v4.1-flash-fast
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
         - id: command-compact
           name: '@deepseek-ai/dsh-command-compact'
         - id: tool-result-pruner
@@ -465,16 +449,8 @@
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1017
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: neuralwatt
-              model: deepseek-v4.1-flash
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: refuseless
-              model: deepseek-v4.1-flash-fast
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
         - id: command-compact
           name: '@deepseek-ai/dsh-command-compact'
         - id: tool-result-pruner
@@ -611,7 +587,7 @@
             Stop scaling until an authoritative result exists.
 
 
-            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: measurement. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/orca/orcacyber-flash-1.0. Capability: measurement. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -660,16 +636,8 @@
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1017
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: neuralwatt
-              model: deepseek-v4.1-flash
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: refuseless
-              model: deepseek-v4.1-flash-fast
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
         - id: command-compact
           name: '@deepseek-ai/dsh-command-compact'
         - id: tool-result-pruner
@@ -806,7 +774,7 @@
             pending. Do not edit source during a firing role.
 
 
-            Preferred model for this role: refuseless/glm-5.3-flash-abliterated. Capability: operations. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/orca/orcacyber-flash-1.0. Capability: operations. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -855,16 +823,8 @@
             modelPolicies:
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1017
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: neuralwatt
-              model: deepseek-v4.1-flash
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
-            - provider: refuseless
-              model: deepseek-v4.1-flash-fast
-              summarizationProvider: refuseless
-              summarizationModel: qwen4-35b-abliterated
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
         - id: command-compact
           name: '@deepseek-ai/dsh-command-compact'
         - id: tool-result-pruner
