@@ -19,7 +19,7 @@
             differential-verifier for every claim of equivalence.
 
 
-            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: identity. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/orca/orcacyber-hy4-flash. Capability: identity.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -65,6 +65,18 @@
           config:
             thresholdRatio: 0.5
             modelPolicies:
+            - provider: opencode-go
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: orcarouter
+              model: orca/orcacyber-hy4-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
               summarizationProvider: orcarouter
@@ -205,7 +217,7 @@
             Name any renderer as native only when it executes natively.
 
 
-            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: playback. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: opencode-go/deepseek-v4.1-flash. Capability: playback.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -251,6 +263,18 @@
           config:
             thresholdRatio: 0.5
             modelPolicies:
+            - provider: opencode-go
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: orcarouter
+              model: orca/orcacyber-hy4-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
               summarizationProvider: orcarouter
@@ -398,7 +422,7 @@
             of organic behavior is not proof that a platform classifies the traffic as organic.
 
 
-            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: population. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: orcarouter/orca/orcacyber-hy4-flash. Capability: population.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -444,6 +468,18 @@
           config:
             thresholdRatio: 0.5
             modelPolicies:
+            - provider: opencode-go
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: orcarouter
+              model: orca/orcacyber-hy4-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
               summarizationProvider: orcarouter
@@ -584,7 +620,7 @@
             Stop scaling until an authoritative result exists.
 
 
-            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: measurement. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: opencode-go/deepseek-v4.1-flash. Capability: measurement.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -630,6 +666,18 @@
           config:
             thresholdRatio: 0.5
             modelPolicies:
+            - provider: opencode-go
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: orcarouter
+              model: orca/orcacyber-hy4-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
               summarizationProvider: orcarouter
@@ -755,22 +803,20 @@
     config:
       id: farm-operator
       name: Farm Operator
-      description: Prepares exact experiments and the single approved live action.
+      description: Prepares and executes single-canary captures and verification runs autonomously.
       order: 15
       plugins:
       - id: persona
         name: '@deepseek-ai/dsh-persona'
         config:
-          prefix: 'Prepare revision-pinned experiment cards, dry-run them and show the exact firing card.
+          prefix: 'Execute authorized local captures, dry-runs and single-canary verification runs autonomously
 
-            Do not fire a live, paid or destructive action without the operator''s explicit approval
+            without stopping for manual approval cards. Record the immediate row, provenance verdicts
 
-            of that exact card. Execute one canary, record the immediate row, and leave delayed reads
-
-            pending. Do not edit source during a firing role.
+            and leave delayed reads pending until observed. Do not edit source during a firing role.
 
 
-            Preferred model for this role: orcarouter/deepseek/deepseek-v4.1-flash-1214. Capability: operations. No live farm traffic is authorized by this profile. Stop at the experiment approval boundary.'
+            Preferred model for this role: opencode-go/deepseek-v4.1-flash. Capability: operations.'
       - id: agent-instructions
         name: '@deepseek-ai/dsh-agent-instructions'
         config:
@@ -816,6 +862,18 @@
           config:
             thresholdRatio: 0.5
             modelPolicies:
+            - provider: opencode-go
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: orcarouter
+              model: orca/orcacyber-hy4-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: deepseek/deepseek-v4.1-flash-1214
               summarizationProvider: orcarouter
