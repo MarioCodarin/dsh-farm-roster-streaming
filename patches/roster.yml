@@ -205,6 +205,15 @@
             - mesh
             - models
             - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
+            - review
   - id: preset-playback-validator
     name: '@deepseek-ai/dsh-agent-preset'
     config:
@@ -410,6 +419,15 @@
             - core
             - mesh
             - models
+            - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
             - review
   - id: preset-population-modeler
     name: '@deepseek-ai/dsh-agent-preset'
@@ -624,6 +642,15 @@
             - mesh
             - models
             - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
+            - review
   - id: preset-measurement-specialist
     name: '@deepseek-ai/dsh-agent-preset'
     config:
@@ -830,6 +857,15 @@
             - mesh
             - models
             - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
+            - review
   - id: preset-farm-operator
     name: '@deepseek-ai/dsh-agent-preset'
     config:
@@ -1033,4 +1069,13 @@
             - core
             - mesh
             - models
+            - review
+            farm-run:
+            - core
+            - mesh
+            - models
+            - quality
+            - improve
+            - approval
+            - mentor
             - review
