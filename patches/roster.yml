@@ -73,6 +73,14 @@
               model: deepseek-v4.1-flash-fast
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: orca/orcacyber-hy4-flash
               summarizationProvider: orcarouter
@@ -268,6 +276,14 @@
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: opencode-go
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
               model: deepseek-v4.1-flash-fast
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
@@ -476,6 +492,14 @@
               model: deepseek-v4.1-flash-fast
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: orca/orcacyber-hy4-flash
               summarizationProvider: orcarouter
@@ -674,6 +698,14 @@
               model: deepseek-v4.1-flash-fast
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: orcarouter
               model: orca/orcacyber-hy4-flash
               summarizationProvider: orcarouter
@@ -867,6 +899,14 @@
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
             - provider: opencode-go
+              model: deepseek-v4.1-flash-fast
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
+              model: deepseek-v4.1-flash
+              summarizationProvider: orcarouter
+              summarizationModel: orca/orcacyber-qwen4-35b-a3b
+            - provider: opencode-go-2
               model: deepseek-v4.1-flash-fast
               summarizationProvider: orcarouter
               summarizationModel: orca/orcacyber-qwen4-35b-a3b
